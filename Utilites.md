@@ -1,0 +1,1 @@
+Utilities are scripts that provide, as the title suggests, utilities. E.X. detecting button presses, importing unity assets and getting the current room code.

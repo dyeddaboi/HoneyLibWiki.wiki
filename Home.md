@@ -1,0 +1,5 @@
+# Welcome to the HoneyLib wiki!
+### Here you can find up-to-date documentation on the features and implementation of HoneyLib.
+You can get started by clicking on one of the following links:
+
+*No links yet!*
